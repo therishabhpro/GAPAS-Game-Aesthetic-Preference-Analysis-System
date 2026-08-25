@@ -1,0 +1,12 @@
+{
+  "_note": "This is a TEMPLATE example. Replace field names with the finalized dataset schema.",
+  "_prompt_version": "0.1.0-template",
+  
+  "example_short_field_1": "warm sunset",
+  "example_short_field_2": "cel-shaded",
+  "example_enum_field": "high",
+  "example_boolean_field": true,
+  "example_number_field": 7,
+  
+  "example_descriptive_field": "The screenshot displays a vast open-world landscape rendered in a distinctive cel-shaded art style. Warm orange and pink tones dominate the sky, creating a striking sunset backdrop. Rolling green hills extend to distant haze-covered mountains. The character silhouette provides a clear focal point against the expansive horizon, emphasizing scale and atmosphere."
+}
